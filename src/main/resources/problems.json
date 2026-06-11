@@ -1,0 +1,1565 @@
+[ {
+  "title" : "Two Sum",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable"
+}, {
+  "title" : "Add Two Numbers",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Math,Recursion"
+}, {
+  "title" : "Longest Substring Without Repeating Characters",
+  "difficulty" : "Medium",
+  "topic" : "Sliding Window,HashTable,String"
+}, {
+  "title" : "Median of Two Sorted Arrays",
+  "difficulty" : "Hard",
+  "topic" : "Array,Binary Search,Divide and Conquer"
+}, {
+  "title" : "Longest Palindromic Substring",
+  "difficulty" : "Medium",
+  "topic" : "DP,Two Pointers,String,Manacher's Algorithm"
+}, {
+  "title" : "Reverse Integer",
+  "difficulty" : "Medium",
+  "topic" : "Math"
+}, {
+  "title" : "String to Integer (atoi)",
+  "difficulty" : "Medium",
+  "topic" : "String"
+}, {
+  "title" : "Palindrome Number",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Container With Most Water",
+  "difficulty" : "Medium",
+  "topic" : "Two Pointers,Greedy"
+}, {
+  "title" : "Integer to Roman",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,Math,String"
+}, {
+  "title" : "Roman to Integer",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,Math,String"
+}, {
+  "title" : "Longest Common Prefix",
+  "difficulty" : "Easy",
+  "topic" : "Trie,String"
+}, {
+  "title" : "3Sum",
+  "difficulty" : "Medium",
+  "topic" : "Two Pointers,Sorting"
+}, {
+  "title" : "Remove Nth Node From End of List",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Two pointers"
+}, {
+  "title" : "Valid Parentheses",
+  "difficulty" : "Easy",
+  "topic" : "String, Stack"
+}, {
+  "title" : "Merge Two Sorted Lists",
+  "difficulty" : "Easy",
+  "topic" : "LinkedList, Recursion"
+}, {
+  "title" : "Generate Parentheses",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking,DP"
+}, {
+  "title" : "Merge k Sorted Lists",
+  "difficulty" : "Hard",
+  "topic" : "Heap,Divide and Conquer,Merge Sort,Linked List"
+}, {
+  "title" : "Swap Nodes in Pairs",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Recursion"
+}, {
+  "title" : "Reverse Nodes in k-Group",
+  "difficulty" : "Hard",
+  "topic" : "LinkedList,Recursion"
+}, {
+  "title" : "Remove Duplicates from Sorted Array",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers"
+}, {
+  "title" : "Remove Element",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers"
+}, {
+  "title" : "Find the Index of the First Occurrence in a String",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String matching"
+}, {
+  "title" : "Divide Two Integers",
+  "difficulty" : "Medium",
+  "topic" : "Math,Bit Manipulation"
+}, {
+  "title" : "Next Permutation",
+  "difficulty" : "Medium",
+  "topic" : "Two Pointers,Array"
+}, {
+  "title" : "Longest Valid Parentheses",
+  "difficulty" : "Hard",
+  "topic" : "DP, Stack"
+}, {
+  "title" : "Search in Rotated Sorted Array",
+  "difficulty" : "Medium",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Find First and Last Position of Element in Sorted Array",
+  "difficulty" : "Medium",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Search Insert Position",
+  "difficulty" : "Easy",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Valid Sudoku",
+  "difficulty" : "Medium",
+  "topic" : "Matrix,HashTable"
+}, {
+  "title" : "Count and Say",
+  "difficulty" : "Medium",
+  "topic" : "String"
+}, {
+  "title" : "First Missing Positive",
+  "difficulty" : "Hard",
+  "topic" : "HashTable, Array"
+}, {
+  "title" : "Trapping Rain Water",
+  "difficulty" : "Hard",
+  "topic" : "DP,Monotonic Stack,Two Pointers"
+}, {
+  "title" : "Multiply Strings",
+  "difficulty" : "Medium",
+  "topic" : "Math,String,Simulation"
+}, {
+  "title" : "Permutations",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking"
+}, {
+  "title" : "Permutations II",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking,Sorting"
+}, {
+  "title" : "Rotate Image",
+  "difficulty" : "Medium",
+  "topic" : "Math,Matrix"
+}, {
+  "title" : "Group Anagrams",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,String,Sorting"
+}, {
+  "title" : "Pow(x, n)",
+  "difficulty" : "Medium",
+  "topic" : "Math,Recursion"
+}, {
+  "title" : "Maximum Subarray",
+  "difficulty" : "Medium",
+  "topic" : "DP,Divide and conquer"
+}, {
+  "title" : "Spiral Matrix",
+  "difficulty" : "Medium",
+  "topic" : "Matrix,Simulation"
+}, {
+  "title" : "Jump Game",
+  "difficulty" : "Medium",
+  "topic" : "DP,Greedy"
+}, {
+  "title" : "Merge Intervals",
+  "difficulty" : "Medium",
+  "topic" : "Sorting"
+}, {
+  "title" : "Length of Last Word",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Rotate List",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Two pointers"
+}, {
+  "title" : "Unique Paths",
+  "difficulty" : "Medium",
+  "topic" : "DP,Math,Combinatorics"
+}, {
+  "title" : "Unique Paths II",
+  "difficulty" : "Medium",
+  "topic" : "DP,Matrix"
+}, {
+  "title" : "Plus One",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Add Binary",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation,Math"
+}, {
+  "title" : "Sqrt(x)",
+  "difficulty" : "Easy",
+  "topic" : "Math,Binary search"
+}, {
+  "title" : "Climbing Stairs",
+  "difficulty" : "Easy",
+  "topic" : "DP,Memoization"
+}, {
+  "title" : "Set Matrix Zeroes",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,Matrix"
+}, {
+  "title" : "Search a 2D Matrix",
+  "difficulty" : "Medium",
+  "topic" : "Matrix,Binary search"
+}, {
+  "title" : "Sort Colors",
+  "difficulty" : "Medium",
+  "topic" : "Sorting,Two pointers"
+}, {
+  "title" : "Subsets",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking,Bit Manipulation"
+}, {
+  "title" : "Word Search",
+  "difficulty" : "Medium",
+  "topic" : "DFS,Backtracking,Matrix"
+}, {
+  "title" : "Remove Duplicates from Sorted Array II",
+  "difficulty" : "Medium",
+  "topic" : "Two Pointers"
+}, {
+  "title" : "Search in Rotated Sorted Array II",
+  "difficulty" : "Medium",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Remove Duplicates from Sorted List II",
+  "difficulty" : "Medium",
+  "topic" : "Linked List,Two Pointers"
+}, {
+  "title" : "Remove Duplicates from Sorted List",
+  "difficulty" : "Easy",
+  "topic" : "Linked List"
+}, {
+  "title" : "Largest Rectangle in Histogram",
+  "difficulty" : "Hard",
+  "topic" : "Monotonic stack"
+}, {
+  "title" : "Partition List",
+  "difficulty" : "Medium",
+  "topic" : "Linked List,Two Pointers"
+}, {
+  "title" : "Merge Sorted Array",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,Sorting"
+}, {
+  "title" : "Subsets II",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking,Bit Manipulation"
+}, {
+  "title" : "Binary Tree Inorder Traversal",
+  "difficulty" : "Easy",
+  "topic" : "DFS,Tree,Binary Tree"
+}, {
+  "title" : "Unique Binary Search Trees",
+  "difficulty" : "Medium",
+  "topic" : "DP,Math,Tree,BST,BT"
+}, {
+  "title" : "Validate Binary Search Tree",
+  "difficulty" : "Medium",
+  "topic" : "DFS,BST,Tree,BT"
+}, {
+  "title" : "Same Tree",
+  "difficulty" : "Easy",
+  "topic" : "DFS,BFS,BT,Tree"
+}, {
+  "title" : "Symmetric Tree",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BFS,BT"
+}, {
+  "title" : "Binary Tree Level Order Traversal",
+  "difficulty" : "Medium",
+  "topic" : "Tree,BT,BFS"
+}, {
+  "title" : "Binary Tree Zigzag Level Order Traversal",
+  "difficulty" : "Medium",
+  "topic" : "Tree,BFS,BT"
+}, {
+  "title" : "Maximum Depth of Binary Tree",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BFS,BT"
+}, {
+  "title" : "Binary Tree Level Order Traversal II",
+  "difficulty" : "Medium",
+  "topic" : "Tree,BFS,BT"
+}, {
+  "title" : "Convert Sorted Array to Binary Search Tree",
+  "difficulty" : "Easy",
+  "topic" : "Divide and Conquer,Tree,BST,BT"
+}, {
+  "title" : "Convert Sorted List to Binary Search Tree",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Divide and Conquer,Tree,BST,BT"
+}, {
+  "title" : "Path Sum",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BFS,BT"
+}, {
+  "title" : "Path Sum II",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking,DFS,BT,Tree"
+}, {
+  "title" : "Pascal's Triangle",
+  "difficulty" : "Easy",
+  "topic" : "DP"
+}, {
+  "title" : "Pascal's Triangle II",
+  "difficulty" : "Easy",
+  "topic" : "DP"
+}, {
+  "title" : "Best Time to Buy and Sell Stock",
+  "difficulty" : "Easy",
+  "topic" : "DP"
+}, {
+  "title" : "Binary Tree Maximum Path Sum",
+  "difficulty" : "Hard",
+  "topic" : "DP, Tree, DFS,BT"
+}, {
+  "title" : "Valid Palindrome",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers"
+}, {
+  "title" : "Single Number",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation"
+}, {
+  "title" : "Copy List with Random Pointer",
+  "difficulty" : "Medium",
+  "topic" : "Hashed Table, Linked List"
+}, {
+  "title" : "Linked List Cycle",
+  "difficulty" : "Easy",
+  "topic" : "Hash Table, Linked List, Two Pointers"
+}, {
+  "title" : "Linked List Cycle II",
+  "difficulty" : "Medium",
+  "topic" : " Hash Table, Linked List, Two Pointers"
+}, {
+  "title" : "Reorder List",
+  "difficulty" : "Medium",
+  "topic" : " Hash Table, Linked List, Stack, Recursion"
+}, {
+  "title" : "Binary Tree Preorder Traversal",
+  "difficulty" : "Easy",
+  "topic" : "Stack, Tree, DFS,BT"
+}, {
+  "title" : "Binary Tree Postorder Traversal",
+  "difficulty" : "Easy",
+  "topic" : "Stack, Tree, DFS,BT"
+}, {
+  "title" : "Sort List",
+  "difficulty" : "Medium",
+  "topic" : "Linked List,Two Pointers,Divide and Conquer,Sorting,Merge Sort"
+}, {
+  "title" : "Evaluate Reverse Polish Notation",
+  "difficulty" : "Medium",
+  "topic" : "Math,Stack"
+}, {
+  "title" : "Reverse Words in a String",
+  "difficulty" : "Medium",
+  "topic" : "Two Pointers"
+}, {
+  "title" : "Maximum Product Subarray",
+  "difficulty" : "Medium",
+  "topic" : "DP"
+}, {
+  "title" : "Find Minimum in Rotated Sorted Array",
+  "difficulty" : "Medium",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Find Minimum in Rotated Sorted Array II",
+  "difficulty" : "Hard",
+  "topic" : " Binary Search"
+}, {
+  "title" : "Intersection of Two Linked Lists",
+  "difficulty" : "Easy",
+  "topic" : "Hash Table, Linked List, Two Pointers"
+}, {
+  "title" : "Find Peak Element",
+  "difficulty" : "Medium",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Maximum Gap",
+  "difficulty" : "Medium",
+  "topic" : "Sorting,Bucket Sort, Radix Sort"
+}, {
+  "title" : "Compare Version Numbers",
+  "difficulty" : "Medium",
+  "topic" : " Two Pointers"
+}, {
+  "title" : "Two Sum II - Input Array Is Sorted",
+  "difficulty" : "Medium",
+  "topic" : " Two Pointers, Binary Search"
+}, {
+  "title" : "Majority Element",
+  "difficulty" : "Easy",
+  "topic" : "Divide and Conquer,Sorting,Hash Table,Counting"
+}, {
+  "title" : "Factorial Trailing Zeroes",
+  "difficulty" : "Medium",
+  "topic" : "MAth"
+}, {
+  "title" : "Combine Two Tables",
+  "difficulty" : "Easy",
+  "topic" : "Database"
+}, {
+  "title" : "Largest Number",
+  "difficulty" : "Medium",
+  "topic" : "Sorting, Greedy, Array,String"
+}, {
+  "title" : "Duplicate Emails",
+  "difficulty" : "Easy",
+  "topic" : "MySQL"
+}, {
+  "title" : "Customers Who Never Order",
+  "difficulty" : "Easy",
+  "topic" : "MySQL"
+}, {
+  "title" : "Rotate Array",
+  "difficulty" : "Medium",
+  "topic" : "Array, MAth, Two Pointers"
+}, {
+  "title" : "Reverse Bits",
+  "difficulty" : "Easy",
+  "topic" : "Divide and Conquer,Bit Manipulation"
+}, {
+  "title" : "Number of 1 Bits",
+  "difficulty" : "Easy",
+  "topic" : "Divide and Conquer,Bit Manipulation"
+}, {
+  "title" : "Delete Duplicate Emails",
+  "difficulty" : "Easy",
+  "topic" : "MySQL"
+}, {
+  "title" : "Binary Tree Right Side View",
+  "difficulty" : "Medium",
+  "topic" : "Tree,DFS,BFS,Binary Tree"
+}, {
+  "title" : "Happy Number",
+  "difficulty" : "Easy",
+  "topic" : "Hash Table, Math,Two Pointers"
+}, {
+  "title" : "Remove Linked List Elements",
+  "difficulty" : "Easy",
+  "topic" : "Linked List,Recursion"
+}, {
+  "title" : "Isomorphic Strings",
+  "difficulty" : "Easy",
+  "topic" : "Hash Table,String"
+}, {
+  "title" : "Reverse Linked List",
+  "difficulty" : "Easy",
+  "topic" : "Linked List, Recursion"
+}, {
+  "title" : "Minimum Size Subarray Sum",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search,Sliding Window, Prefix Sum"
+}, {
+  "title" : "Kth Largest Element in an Array",
+  "difficulty" : "Medium",
+  "topic" : "Array,Divide and Conquer,Sorting,Heap,Quickselect"
+}, {
+  "title" : "Contains Duplicate",
+  "difficulty" : "Easy",
+  "topic" : "Array,HAsh Table,Sorting"
+}, {
+  "title" : "Contains Duplicate II",
+  "difficulty" : "Easy",
+  "topic" : "Array,HAsh Table,Sliding Window"
+}, {
+  "title" : "Count Complete Tree Nodes",
+  "difficulty" : "Easy",
+  "topic" : "Binary Search,Bit Manipulation,Tree,Binary Tree"
+}, {
+  "title" : "Implement Stack using Queues",
+  "difficulty" : "Easy",
+  "topic" : "Stack,Designn,Queue"
+}, {
+  "title" : "Kth Smallest Element in a BST",
+  "difficulty" : "Medium",
+  "topic" : "Tree,DFS,BFS,Binary Tree"
+}, {
+  "title" : "Power of Two",
+  "difficulty" : "Easy",
+  "topic" : "Math,Bit Manipulation,Recursion"
+}, {
+  "title" : "Implement Queue using Stacks",
+  "difficulty" : "Easy",
+  "topic" : "Stack,Design,Queue"
+}, {
+  "title" : "Palindrome Linked List",
+  "difficulty" : "Easy",
+  "topic" : "Linked List,Two Pointers,Stack,Recursion"
+}, {
+  "title" : "Delete Node in a Linked List",
+  "difficulty" : "Medium",
+  "topic" : "Linked List"
+}, {
+  "title" : "Search a 2D Matrix II",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search,Divide and Conquer,Matrix"
+}, {
+  "title" : "Valid Anagram",
+  "difficulty" : "Easy",
+  "topic" : "Hash Table,String,Sorting"
+}, {
+  "title" : "Binary Tree Paths",
+  "difficulty" : "Easy",
+  "topic" : "String,Backtracking,Tree,DFS,Binary Tree"
+}, {
+  "title" : "Add Digits",
+  "difficulty" : "Easy",
+  "topic" : "Math,Simulation,Number Theory"
+}, {
+  "title" : "Single Number III",
+  "difficulty" : "Medium",
+  "topic" : "Array,Bit Manipulation"
+}, {
+  "title" : "Ugly Number",
+  "difficulty" : "Easy",
+  "topic" : "Junior,MAth"
+}, {
+  "title" : "Missing Number",
+  "difficulty" : "Easy",
+  "topic" : "Array,Hash Table,Math,Binary Search,Bit Manipulation,Sorting"
+}, {
+  "title" : "Integer to English Words",
+  "difficulty" : "Hard",
+  "topic" : "Math,String,Recursion"
+}, {
+  "title" : "First Bad Version",
+  "difficulty" : "Easy",
+  "topic" : "Binary Search,Interactive"
+}, {
+  "title" : "Move Zeroes",
+  "difficulty" : "Easy",
+  "topic" : "Array,Two Pointers"
+}, {
+  "title" : "Find the Duplicate Number",
+  "difficulty" : "Medium",
+  "topic" : "Array,Two Pointers,Binary Search,Bit Manipulation"
+}, {
+  "title" : "Word Pattern",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String"
+}, {
+  "title" : "Nim Game",
+  "difficulty" : "Easy",
+  "topic" : "Math,Brainteaser,Game Theory"
+}, {
+  "title" : "Bulls and Cows",
+  "difficulty" : "Medium",
+  "topic" : "Hash Table, String,Counting"
+}, {
+  "title" : "Coin Change",
+  "difficulty" : "Medium",
+  "topic" : "Array,DP,BFS"
+}, {
+  "title" : "Power of Three",
+  "difficulty" : "Easy",
+  "topic" : "Math,Recursion"
+}, {
+  "title" : "Odd Even Linked List",
+  "difficulty" : "Medium",
+  "topic" : "Linked List"
+}, {
+  "title" : "Counting Bits",
+  "difficulty" : "Easy",
+  "topic" : "DP,Bit Manipulation"
+}, {
+  "title" : "Power of Four",
+  "difficulty" : "Easy",
+  "topic" : "Math,Bit Manipulation,Recursion"
+}, {
+  "title" : "Reverse String",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String"
+}, {
+  "title" : "Reverse Vowels of a String",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String"
+}, {
+  "title" : "Top K Frequent Elements",
+  "difficulty" : "Medium",
+  "topic" : "Array,Hash Table,Divide and Conquer,Sorting,Heap,Bucket Sort,Counting,Quickselect"
+}, {
+  "title" : "Intersection of Two Arrays",
+  "difficulty" : "Easy",
+  "topic" : "Array,Hash Table,Two Pointers,Binary Search,Sorting"
+}, {
+  "title" : "Intersection of Two Arrays II",
+  "difficulty" : "Easy",
+  "topic" : "Array,Hash Table,Two Pointers,Binary Search,Sorting"
+}, {
+  "title" : "Valid Perfect Square",
+  "difficulty" : "Easy",
+  "topic" : "Math,Binary Search"
+}, {
+  "title" : "Sum of Two Integers",
+  "difficulty" : "Medium",
+  "topic" : "Math,Bit MAnipulation"
+}, {
+  "title" : "Shuffle an Array",
+  "difficulty" : "Medium",
+  "topic" : "Array, Math,Design,Randomized"
+}, {
+  "title" : "First Unique Character in a String",
+  "difficulty" : "Easy",
+  "topic" : "Junior,Hash Table,String,Queue,Counting"
+}, {
+  "title" : "Find the Difference",
+  "difficulty" : "Easy",
+  "topic" : "Junior,Hash Table,String,Bit MAnipulation,Sorting"
+}, {
+  "title" : "Is Subsequence",
+  "difficulty" : "Easy",
+  "topic" : "Junior,Two Pointers,String,DP"
+}, {
+  "title" : "Sum of Left Leaves",
+  "difficulty" : "Easy",
+  "topic" : "Jnior,Tree,DFS,BFS,Binary Tree"
+}, {
+  "title" : "Longest Palindrome",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String,Greedy"
+}, {
+  "title" : "Third Maximum Number",
+  "difficulty" : "Easy",
+  "topic" : "Array,Sorting"
+}, {
+  "title" : "Add Strings",
+  "difficulty" : "Easy",
+  "topic" : "Math,String,Simulation"
+}, {
+  "title" : "Partition Equal Subset Sum",
+  "difficulty" : "Medium",
+  "topic" : "Array,DP"
+}, {
+  "title" : "Longest Repeating Character Replacement",
+  "difficulty" : "Medium",
+  "topic" : "Sliding Window,String,HashTable"
+}, {
+  "title" : "Find All Anagrams in a String",
+  "difficulty" : "Medium",
+  "topic" : "String,HashTable,Sliding Window"
+}, {
+  "title" : "Arranging Coins",
+  "difficulty" : "Easy",
+  "topic" : "Math,Binary Search"
+}, {
+  "title" : "Find All Numbers Disappeared in an Array",
+  "difficulty" : "Easy",
+  "topic" : "HashTable"
+}, {
+  "title" : "Assign Cookies",
+  "difficulty" : "Easy",
+  "topic" : "Greedy,Two Pointers,Sorting"
+}, {
+  "title" : "Hamming Distance",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation"
+}, {
+  "title" : "Number Complement",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation"
+}, {
+  "title" : "Total Hamming Distance",
+  "difficulty" : "Medium",
+  "topic" : "Bit Manipulation,Math"
+}, {
+  "title" : "Max Consecutive Ones",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Predict the Winner",
+  "difficulty" : "Medium",
+  "topic" : "DP,Math,Game Theory,Recursion"
+}, {
+  "title" : "Next Greater Element I",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Stack,Monotonic Stack"
+}, {
+  "title" : "Find Mode in Binary Search Tree",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BST,BT"
+}, {
+  "title" : "Next Greater Element II",
+  "difficulty" : "Medium",
+  "topic" : "Array,Stack,Monotonic stack"
+}, {
+  "title" : "Fibonacci Number",
+  "difficulty" : "Easy",
+  "topic" : "DP,Math,Recursion,Memoization"
+}, {
+  "title" : "Coin Change II",
+  "difficulty" : "Medium",
+  "topic" : "DP"
+}, {
+  "title" : "Detect Capital",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Continuous Subarray Sum",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,Math,Prefix Sum"
+}, {
+  "title" : "Single Element in a Sorted Array",
+  "difficulty" : "Medium",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Reverse Words in a String III",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String"
+}, {
+  "title" : "Subarray Sum Equals K",
+  "difficulty" : "Medium",
+  "topic" : "Prefix Sum,HashTable,Array"
+}, {
+  "title" : "Can Place Flowers",
+  "difficulty" : "Easy",
+  "topic" : "Greedy"
+}, {
+  "title" : "Sum of Square Numbers",
+  "difficulty" : "Medium",
+  "topic" : "Math,Two Pointers,Binary Search"
+}, {
+  "title" : "Set Mismatch",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation,Sorting,HashTable"
+}, {
+  "title" : "Robot Return to Origin",
+  "difficulty" : "Easy",
+  "topic" : "String,Simulation"
+}, {
+  "title" : "Second Minimum Node In a Binary Tree",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BT"
+}, {
+  "title" : "Baseball Game",
+  "difficulty" : "Easy",
+  "topic" : "Array,Stack,Simulation"
+}, {
+  "title" : "Search in a Binary Search Tree",
+  "difficulty" : "Easy",
+  "topic" : "Tree,BST,BT"
+}, {
+  "title" : "Binary Search",
+  "difficulty" : "Easy",
+  "topic" : "Binary Search"
+}, {
+  "title" : "Design HashSet",
+  "difficulty" : "Easy",
+  "topic" : "Design,HashTable,Hash Function,Linked List"
+}, {
+  "title" : "Design HashMap",
+  "difficulty" : "Easy",
+  "topic" : "Design,HashTable,Hash Function,Linked List"
+}, {
+  "title" : "To Lower Case",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Find Pivot Index",
+  "difficulty" : "Easy",
+  "topic" : "Prefix Sum,Array"
+}, {
+  "title" : "Find Smallest Letter Greater Than Target",
+  "difficulty" : "Easy",
+  "topic" : "Binary Search,Array"
+}, {
+  "title" : "Min Cost Climbing Stairs",
+  "difficulty" : "Easy",
+  "topic" : "DP,Array"
+}, {
+  "title" : "Jewels and Stones",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String"
+}, {
+  "title" : "Letter Case Permutation",
+  "difficulty" : "Medium",
+  "topic" : "Backtracking,Bit Manipulation,String"
+}, {
+  "title" : "Rotated Digits",
+  "difficulty" : "Medium",
+  "topic" : "DP,Math"
+}, {
+  "title" : "Rotate String",
+  "difficulty" : "Easy",
+  "topic" : "String,String Matching"
+}, {
+  "title" : "Backspace String Compare",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String,Stack,Simulation"
+}, {
+  "title" : "Peak Index in a Mountain Array",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary search"
+}, {
+  "title" : "Binary Gap",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation"
+}, {
+  "title" : "Leaf-Similar Trees",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BT"
+}, {
+  "title" : "Koko Eating Bananas",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search"
+}, {
+  "title" : "Middle of the Linked List",
+  "difficulty" : "Easy",
+  "topic" : "Linked List,Two Pointers"
+}, {
+  "title" : "Stone Game",
+  "difficulty" : "Medium",
+  "topic" : "Array,Math,DP,Game Theory"
+}, {
+  "title" : "Sort an Array",
+  "difficulty" : "Medium",
+  "topic" : "Divide and Conquer,Sorting,Heap,Merge Sort,Bucket Sort,Counting Sort,Radix sort"
+}, {
+  "title" : "Range Sum of BST",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BST,BT"
+}, {
+  "title" : "Pancake Sorting",
+  "difficulty" : "Medium",
+  "topic" : "Two pointers,Greedy,Sorting"
+}, {
+  "title" : "Squares of a Sorted Array",
+  "difficulty" : "Easy",
+  "topic" : "Two pointers,Sorting"
+}, {
+  "title" : "Add to Array-Form of Integer",
+  "difficulty" : "Easy",
+  "topic" : "Array,Math"
+}, {
+  "title" : "Rotting Oranges",
+  "difficulty" : "Medium",
+  "topic" : "BFS,Array,Matrix"
+}, {
+  "title" : "Complement of Base 10 Integer",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation"
+}, {
+  "title" : "Pairs of Songs With Total Durations Divisible by 60",
+  "difficulty" : "Medium",
+  "topic" : "Array,Hash Table,Counting"
+}, {
+  "title" : "Capacity To Ship Packages Within D Days",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search"
+}, {
+  "title" : "Partition Array Into Three Parts With Equal Sum",
+  "difficulty" : "Easy",
+  "topic" : "Array,Greedy"
+}, {
+  "title" : "Sum of Root To Leaf Binary Numbers",
+  "difficulty" : "Easy",
+  "topic" : "Tree,DFS,BT"
+}, {
+  "title" : "Remove All Adjacent Duplicates In String",
+  "difficulty" : "Easy",
+  "topic" : "String,Stack"
+}, {
+  "title" : "Remove All Adjacent Duplicates in String II",
+  "difficulty" : "Medium",
+  "topic" : "String,Stack"
+}, {
+  "title" : "Split a String in Balanced Strings",
+  "difficulty" : "Easy",
+  "topic" : "String,Greedy,Counting"
+}, {
+  "title" : "Subtract the Product and Sum of Digits of an Integer",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Group the People Given the Group Size They Belong To",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,Greedy"
+}, {
+  "title" : "Convert Binary Number in a Linked List to Integer",
+  "difficulty" : "Easy",
+  "topic" : "LinkedList,Math"
+}, {
+  "title" : "Deepest Leaves Sum",
+  "difficulty" : "Medium",
+  "topic" : "DFS,Tree,BFS,BT"
+}, {
+  "title" : "Find N Unique Integers Sum up to Zero",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Check If N and Its Double Exist",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Two Pointers,Binary Search,Sorting"
+}, {
+  "title" : "Count Negative Numbers in a Sorted Matrix",
+  "difficulty" : "Easy",
+  "topic" : "Array,Bianry Search,Matrix"
+}, {
+  "title" : "Sort Integers by The Number of 1 Bits",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation,Sorting,counting"
+}, {
+  "title" : "How Many Numbers Are Smaller Than the Current Number",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Sorting,Counting Sort"
+}, {
+  "title" : "Balance a Binary Search Tree",
+  "difficulty" : "Medium",
+  "topic" : "Divide and Conquer,Greedy,Tree,DFS,BST,BT"
+}, {
+  "title" : "Four Divisors",
+  "difficulty" : "Medium",
+  "topic" : "Math,Array"
+}, {
+  "title" : "Check if There is a Valid Path in a Grid",
+  "difficulty" : "Medium",
+  "topic" : "DFS,Array,BFS,Union-Find,Matrix"
+}, {
+  "title" : "Longest Happy Prefix",
+  "difficulty" : "Hard",
+  "topic" : "String,Rolling Hash, String Matching, Hash Function"
+}, {
+  "title" : "Number of Steps to Reduce a Number in Binary Representation to One",
+  "difficulty" : "Medium",
+  "topic" : "String,Bit Manipulation,Simulation"
+}, {
+  "title" : "Destination City",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,String"
+}, {
+  "title" : "Build an Array With Stack Operations",
+  "difficulty" : "Medium",
+  "topic" : "Array,Stack,Simulation"
+}, {
+  "title" : "Shuffle the Array",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Running Sum of 1d Array",
+  "difficulty" : "Easy",
+  "topic" : "Array,Prefix Sum"
+}, {
+  "title" : "The kth Factor of n",
+  "difficulty" : "Medium",
+  "topic" : "Math,Number Theory"
+}, {
+  "title" : "Number of Good Pairs",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Math,Counting"
+}, {
+  "title" : "Water Bottles",
+  "difficulty" : "Easy",
+  "topic" : "Math,Simulation"
+}, {
+  "title" : "Count Good Triplets",
+  "difficulty" : "Easy",
+  "topic" : "Array,Enumeration"
+}, {
+  "title" : "Defuse the Bomb",
+  "difficulty" : "Easy",
+  "topic" : "Array,Sliding Window"
+}, {
+  "title" : "Check If Two String Arrays are Equivalent",
+  "difficulty" : "Easy",
+  "topic" : "Array,String"
+}, {
+  "title" : "Richest Customer Wealth",
+  "difficulty" : "Easy",
+  "topic" : "Matrix,Array"
+}, {
+  "title" : "Count the Number of Consistent Strings",
+  "difficulty" : "Easy",
+  "topic" : "Array,Hashtable,string,Bit Manipulation"
+}, {
+  "title" : "Maximum Erasure Value",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Sliding Window"
+}, {
+  "title" : "Determine if String Halves Are Alike",
+  "difficulty" : "Easy",
+  "topic" : "String,Counting"
+}, {
+  "title" : "Calculate Money in Leetcode Bank",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Swapping Nodes in a Linked List",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Two Pointers"
+}, {
+  "title" : "Find the Highest Altitude",
+  "difficulty" : "Easy",
+  "topic" : "Array,Prefix Sum"
+}, {
+  "title" : "Check if Array Is Sorted and Rotated",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Minimum Number of Operations to Move All Balls to Each Box",
+  "difficulty" : "Medium",
+  "topic" : "Array,String,Prefix Sum"
+}, {
+  "title" : "Find Center of Star Graph",
+  "difficulty" : "Easy",
+  "topic" : "Graph Theory"
+}, {
+  "title" : "Second Largest Digit in a String",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String"
+}, {
+  "title" : "Truncate Sentence",
+  "difficulty" : "Easy",
+  "topic" : "Array,String"
+}, {
+  "title" : "Check if the Sentence Is Pangram",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String"
+}, {
+  "title" : "Sorting the Sentence",
+  "difficulty" : "Easy",
+  "topic" : "String, Sorting"
+}, {
+  "title" : "Rotating the Box",
+  "difficulty" : "Medium",
+  "topic" : "Array,Two Pointers,Matrix"
+}, {
+  "title" : "Sum of All Subset XOR Totals",
+  "difficulty" : "Easy",
+  "topic" : "Math,Array,Bit Manipulation,Backtracking,Enumeration,Combinatorics"
+}, {
+  "title" : "Substrings of Size Three with Distinct Characters",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String,Sliding Window,Counting"
+}, {
+  "title" : "Find a Peak Element II",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search,Matrix"
+}, {
+  "title" : "Build Array from Permutation",
+  "difficulty" : "Easy",
+  "topic" : "Array,Simulation"
+}, {
+  "title" : "Concatenation of Array",
+  "difficulty" : "Easy",
+  "topic" : "Array,Simulation"
+}, {
+  "title" : "Delete Characters to Make Fancy String",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Find if Path Exists in Graph",
+  "difficulty" : "Easy",
+  "topic" : "DFS,BFS,Graph Theory,Union-Find"
+}, {
+  "title" : "Find the Middle Index in Array",
+  "difficulty" : "Easy",
+  "topic" : "Array,Prefix Sum"
+}, {
+  "title" : "Reverse Prefix of Word",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String,Stack"
+}, {
+  "title" : "Count Number of Pairs With Absolute Difference K",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Counting"
+}, {
+  "title" : "Maximum Difference Between Increasing Elements",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Simple Bank System",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Design,Simulation"
+}, {
+  "title" : "Next Greater Numerically Balanced Number",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,Math,Backtracking,Counting,Enumeration"
+}, {
+  "title" : "Find Target Indices After Sorting Array",
+  "difficulty" : "Easy",
+  "topic" : "Array,Binary Search,Sorting"
+}, {
+  "title" : "Delete the Middle Node of a Linked List",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Two Pointers"
+}, {
+  "title" : "Find First Palindromic String in the Array",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String"
+}, {
+  "title" : "Maximum Number of Words Found in Sentences",
+  "difficulty" : "Easy",
+  "topic" : "Array,String"
+}, {
+  "title" : "Capitalize the Title",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Count Elements With Strictly Smaller and Greater Elements",
+  "difficulty" : "Easy",
+  "topic" : "Array,Sorting,Counting"
+}, {
+  "title" : "Rearrange Array Elements by Sign",
+  "difficulty" : "Medium",
+  "topic" : "Array,Two Pointers,Simulation"
+}, {
+  "title" : "Partition Array According to Given Pivot",
+  "difficulty" : "Medium",
+  "topic" : "Array,two Pointers,Simulation"
+}, {
+  "title" : "Count Operations to Obtain Zero",
+  "difficulty" : "Easy",
+  "topic" : "Math,Simulation"
+}, {
+  "title" : "Merge Nodes in Between Zeros",
+  "difficulty" : "Medium",
+  "topic" : "LinkedList,Simulation"
+}, {
+  "title" : "Counting Words With a Given Prefix",
+  "difficulty" : "Easy",
+  "topic" : "Array,String,String Matching"
+}, {
+  "title" : "Minimum Bit Flips to Convert Number",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation"
+}, {
+  "title" : "Find Triangular Sum of an Array",
+  "difficulty" : "Medium",
+  "topic" : "Array,Math,Simulation,Combinatorics,Number theory"
+}, {
+  "title" : "Add Two Integers",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Count Prefixes of a Given String",
+  "difficulty" : "Easy",
+  "topic" : "Array,String"
+}, {
+  "title" : "Largest Combination With Bitwise AND Greater Than Zero",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Bit Manipulation,Counting"
+}, {
+  "title" : "Successful Pairs of Spells and Potions",
+  "difficulty" : "Medium",
+  "topic" : "Combinatorics"
+}, {
+  "title" : "First Letter to Appear Twice",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String,Bit Manipulation,Counting"
+}, {
+  "title" : "Longest Subsequence With Limited Sum",
+  "difficulty" : "Easy",
+  "topic" : "Array,Binary Search,Greedy,Sorting,Prefix Sum"
+}, {
+  "title" : "Removing Stars From a String",
+  "difficulty" : "Medium",
+  "topic" : "String,Stack,Simulation"
+}, {
+  "title" : "Strictly Palindromic Number",
+  "difficulty" : "Medium",
+  "topic" : "Math,Two Pointers,Brainteaser"
+}, {
+  "title" : "Most Frequent Even Element",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Counting"
+}, {
+  "title" : "Smallest Even Multiple",
+  "difficulty" : "Easy",
+  "topic" : "Math,Number Theory"
+}, {
+  "title" : "Sort the People",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,String,Sorting"
+}, {
+  "title" : "Convert the Temperature",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Find the Pivot Integer",
+  "difficulty" : "Easy",
+  "topic" : "Math,Prefix Sum"
+}, {
+  "title" : "Circular Sentence",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Minimum Common Value",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Two Pointers,Binary Search"
+}, {
+  "title" : "Separate the Digits in an Array",
+  "difficulty" : "Easy",
+  "topic" : "Array,Simulation"
+}, {
+  "title" : "Left and Right Sum Differences",
+  "difficulty" : "Easy",
+  "topic" : "Array,Prefix Sum"
+}, {
+  "title" : "Prime Subtraction Operation",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search,Greedy,Number Theory"
+}, {
+  "title" : "Counter",
+  "difficulty" : "Easy",
+  "topic" : "JavaScript"
+}, {
+  "title" : "Sum Multiples",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Find the Prefix Common Array of Two Arrays",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Bit Manipulation"
+}, {
+  "title" : "Counter II",
+  "difficulty" : "Easy",
+  "topic" : "JavaScript"
+}, {
+  "title" : "Create Hello World Function",
+  "difficulty" : "Easy",
+  "topic" : "JavaScript"
+}, {
+  "title" : "Return Length of Arguments Passed",
+  "difficulty" : "Easy",
+  "topic" : "JavaScript"
+}, {
+  "title" : "To Be Or Not To Be",
+  "difficulty" : "Easy",
+  "topic" : "JavaScript"
+}, {
+  "title" : "Neither Minimum nor Maximum",
+  "difficulty" : "Easy",
+  "topic" : "Array,Sorting"
+}, {
+  "title" : "Sort Vowels in a String",
+  "difficulty" : "Medium",
+  "topic" : "String,Sorting"
+}, {
+  "title" : "Furthest Point From Origin",
+  "difficulty" : "Easy",
+  "topic" : "String,Counting"
+}, {
+  "title" : "Check if Strings Can be Made Equal With Operations I",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Count Symmetric Integers",
+  "difficulty" : "Easy",
+  "topic" : "Math,Enumeration"
+}, {
+  "title" : "Display the First Three Rows",
+  "difficulty" : "Easy",
+  "topic" : "Pandas"
+}, {
+  "title" : "Create a New Column",
+  "difficulty" : "Easy",
+  "topic" : "Pandas"
+}, {
+  "title" : "Minimum Number of Changes to Make Binary String Beautiful",
+  "difficulty" : "Medium",
+  "topic" : "String"
+}, {
+  "title" : "Find Words Containing Character",
+  "difficulty" : "Easy",
+  "topic" : "Array,String"
+}, {
+  "title" : "Find the Peaks",
+  "difficulty" : "Easy",
+  "topic" : "Array,Enumeration"
+}, {
+  "title" : "Find Missing and Repeated Values",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Math,Matrix"
+}, {
+  "title" : "Find if Array Can Be Sorted",
+  "difficulty" : "Medium",
+  "topic" : "Array,Bit Manipulation,Sorting"
+}, {
+  "title" : "Score of a String",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Count the Number of Special Characters I",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String"
+}, {
+  "title" : "Count the Number of Special Characters II",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,String"
+}, {
+  "title" : "Valid Word",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Sum of Digit Differences of All Pairs",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Math,Counting"
+}, {
+  "title" : "String Compression III",
+  "difficulty" : "Medium",
+  "topic" : "String"
+}, {
+  "title" : "Clear Digits",
+  "difficulty" : "Easy",
+  "topic" : "String,Stack,Simulation"
+}, {
+  "title" : "Delete Nodes From Linked List Present in Array",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,LinkedList"
+}, {
+  "title" : "Find if Digit Game Can Be Won",
+  "difficulty" : "Easy",
+  "topic" : "Array,Math"
+}, {
+  "title" : "Convert Date to Binary",
+  "difficulty" : "Easy",
+  "topic" : "Math,String"
+}, {
+  "title" : "Find the K-th Character in String Game I",
+  "difficulty" : "Easy",
+  "topic" : "Math,Bit Manipulation,Recursion,Simulation"
+}, {
+  "title" : "Construct the Minimum Bitwise Array I",
+  "difficulty" : "Easy",
+  "topic" : "Array,Bit Manipulation"
+}, {
+  "title" : "Check Balanced String",
+  "difficulty" : "Easy",
+  "topic" : "String"
+}, {
+  "title" : "Smallest Divisible Digit Product I",
+  "difficulty" : "Easy",
+  "topic" : "Math,Enumeration"
+}, {
+  "title" : "Make Array Elements Equal to Zero",
+  "difficulty" : "Easy",
+  "topic" : "Array,Simulation,Prefix Sum"
+}, {
+  "title" : "Zero Array Transformation I",
+  "difficulty" : "Medium",
+  "topic" : "Array,Prefix Sum"
+}, {
+  "title" : "Smallest Number With All Set Bits",
+  "difficulty" : "Easy",
+  "topic" : "Math,Bit Manipulation"
+}, {
+  "title" : "Maximum Difference Between Adjacent Elements in a Circular Array",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Sum of Variable Length Subarrays",
+  "difficulty" : "Easy",
+  "topic" : "Array,Prefix Sum"
+}, {
+  "title" : "Check If Digits Are Equal in String After Operations I",
+  "difficulty" : "Easy",
+  "topic" : "Math,String,Simulation,Combinatorics,Number Theory"
+}, {
+  "title" : "Fruits Into Baskets II",
+  "difficulty" : "Easy",
+  "topic" : "Array,Binary Search,Segment Tree,Simulation,Ordered Set"
+}, {
+  "title" : "Unique 3-Digit Even Numbers",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Recursion,Enumeration"
+}, {
+  "title" : "Reverse Degree of a String",
+  "difficulty" : "Easy",
+  "topic" : "String,Simulation"
+}, {
+  "title" : "Minimum Cost to Reach Every Position",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Minimum Pair Removal to Sort Array I",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,LinkedList,Heap,Simulation,Doubly-LinkedList,Ordered Set"
+}, {
+  "title" : "Minimum Operations to Make Array Sum Divisible by K",
+  "difficulty" : "Easy",
+  "topic" : "Array,Math"
+}, {
+  "title" : "Find Closest Person",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Calculate Score After Performing Instructions",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,String,Simulation"
+}, {
+  "title" : "Make Array Non-decreasing",
+  "difficulty" : "Medium",
+  "topic" : "Array,Stack,Greedy,Monotonic Stack"
+}, {
+  "title" : "Find Most Frequent Vowel and Consonant",
+  "difficulty" : "Easy",
+  "topic" : "HashTable,String,Counting"
+}, {
+  "title" : "Minimum Adjacent Swaps to Alternate Parity",
+  "difficulty" : "Medium",
+  "topic" : "Array,Greedy"
+}, {
+  "title" : "Check if Any Element Has Prime Frequency",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Math,Counting,Number Theory"
+}, {
+  "title" : "Split Array by Prime Indices",
+  "difficulty" : "Medium",
+  "topic" : "Array,Math,Number Theory"
+}, {
+  "title" : "Check Divisibility by Digit Sum and Product",
+  "difficulty" : "Easy",
+  "topic" : "Math"
+}, {
+  "title" : "Count Number of Trapezoids I",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Math,Geometry"
+}, {
+  "title" : "Earliest Finish Time for Land and Water Rides I",
+  "difficulty" : "Easy",
+  "topic" : "Array,Two Pointers,Binary Search,Greedy,Sorting"
+}, {
+  "title" : "Minimum Removals to Balance Array",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search,Sliding window,Sorting"
+}, {
+  "title" : "Minimum Sensors to Cover Grid",
+  "difficulty" : "Medium",
+  "topic" : "Math"
+}, {
+  "title" : "Restore Finishing Order",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable"
+}, {
+  "title" : "Minimum Operations to Equalize Array",
+  "difficulty" : "Easy",
+  "topic" : "Array,Bit Manipulation,Brainteaser"
+}, {
+  "title" : "Minimum Operations to Transform String",
+  "difficulty" : "Medium",
+  "topic" : "String,Greedy"
+}, {
+  "title" : "Count Bowl Subarrays",
+  "difficulty" : "Medium",
+  "topic" : "Array,Stack,Monotonic Stack"
+}, {
+  "title" : "Smallest Absent Positive Greater Than Average",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable"
+}, {
+  "title" : "Minimum Discards to Balance Inventory",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Sliding Window,Simulation,Counting"
+}, {
+  "title" : "Earliest Time to Finish One Task",
+  "difficulty" : "Easy",
+  "topic" : "Array"
+}, {
+  "title" : "Maximize Sum of At Most K Distinct Elements",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Greedy,Sorting"
+}, {
+  "title" : "Compute Alternating Sum",
+  "difficulty" : "Easy",
+  "topic" : "Array,Simulation"
+}, {
+  "title" : "Longest Fibonacci Subarray",
+  "difficulty" : "Medium",
+  "topic" : "Array"
+}, {
+  "title" : "Sum of Elements With Frequency Divisible by K",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Counting"
+}, {
+  "title" : "Find Missing Elements",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Sorting"
+}, {
+  "title" : "Minimum Moves to Equal Array Elements III",
+  "difficulty" : "Easy",
+  "topic" : "Array,Math"
+}, {
+  "title" : "Count Subarrays With Majority Element I",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Divide and Conquer,Segment Tree,Merge Sort,Counting,Prefix Sum"
+}, {
+  "title" : "Reverse String Prefix",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String"
+}, {
+  "title" : "Minimum Subarray Length With Distinct Sum At Least K",
+  "difficulty" : "Medium",
+  "topic" : "Sliding Window,HashTable,Array"
+}, {
+  "title" : "Find Maximum Value in a Constrained Sequence",
+  "difficulty" : "Medium",
+  "topic" : "Array,Greedy"
+}, {
+  "title" : "Minimum Prefix Removal to Make Array Strictly Increasing",
+  "difficulty" : "Medium",
+  "topic" : "Array"
+}, {
+  "title" : "Rotate Non Negative Elements",
+  "difficulty" : "Medium",
+  "topic" : "Array,Simulation"
+}, {
+  "title" : "Reverse Letters Then Special Characters in a String",
+  "difficulty" : "Easy",
+  "topic" : "Two Pointers,String,Simulation"
+}, {
+  "title" : "Minimum K to Reduce Array Within Limit",
+  "difficulty" : "Medium",
+  "topic" : "Array,Binary Search"
+}, {
+  "title" : "Count Monobit Integers",
+  "difficulty" : "Easy",
+  "topic" : "Bit Manipulation,Enumeration"
+}, {
+  "title" : "Final Element After Subarray Deletions",
+  "difficulty" : "Medium",
+  "topic" : "Array,Math,Brainteaser,Game Theory"
+}, {
+  "title" : "Design Ride Sharing System",
+  "difficulty" : "Medium",
+  "topic" : "HashTable,Design,Queue,Data Stream"
+}, {
+  "title" : "Weighted Word Mapping",
+  "difficulty" : "Easy",
+  "topic" : "Array,String,Simulation"
+}, {
+  "title" : "Number of Prefix Connected Groups",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,String,Counting"
+}, {
+  "title" : "House Robber V",
+  "difficulty" : "Medium",
+  "topic" : "Array,DP"
+}, {
+  "title" : "Toggle Light Bulbs",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Sorting,Simulation"
+}, {
+  "title" : "First Element with Unique Frequency",
+  "difficulty" : "Medium",
+  "topic" : "Array,HashTable,Counting"
+}, {
+  "title" : "Smallest Pair With Different Frequencies",
+  "difficulty" : "Easy",
+  "topic" : "Array,HashTable,Counting"
+}, {
+  "title" : null,
+  "difficulty" : null,
+  "topic" : null
+} ]
